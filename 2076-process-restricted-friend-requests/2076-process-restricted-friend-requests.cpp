@@ -30,7 +30,7 @@ public:
         }
 
         vector<bool> ans;
-        for(auto &req : requests) {
+        for(auto req : requests) {
             int u = find(req[0]);
             int v = find(req[1]);
             bool flag = true;
