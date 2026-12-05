@@ -17,6 +17,7 @@
 | [0204-count-primes](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0268-missing-number) |
 | [0343-integer-break](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0343-integer-break) |
 | [0368-largest-divisible-subset](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0368-largest-divisible-subset) |
@@ -247,6 +248,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0349-intersection-of-two-arrays) |
@@ -533,6 +535,7 @@
 | [0152-maximum-product-subarray](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0213-house-robber-ii) |
+| [0264-ugly-number-ii](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0264-ugly-number-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0300-longest-increasing-subsequence) |
 | [0312-burst-balloons](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0322-coin-change) |
@@ -791,6 +794,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0239-sliding-window-maximum) |
+| [0264-ugly-number-ii](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0264-ugly-number-ii) |
 | [0295-find-median-from-data-stream](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0743-network-delay-time) |
