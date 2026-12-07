@@ -19,7 +19,7 @@ public:
             }
         }
 
-        cout << count <<  " ";
+        // cout << count << " ";
 
         for(int i = 0; i < n; i++) {
             if(hamsters[i] == 'H') count++;
