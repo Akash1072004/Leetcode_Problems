@@ -1251,4 +1251,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Akash1072004/Leetcode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/Akash1072004/Leetcode_Problems/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
