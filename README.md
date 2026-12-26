@@ -239,6 +239,7 @@
 | [3809-best-reachable-tower](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3809-best-reachable-tower) |
 | [3819-rotate-non-negative-elements](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3819-rotate-non-negative-elements) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 | [3850-count-sequences-to-k](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3850-count-sequences-to-k) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3875-construct-uniform-parity-array-i) |
@@ -309,6 +310,7 @@
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
 | [3816-lexicographically-smallest-string-after-deleting-duplicate-characters](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3816-lexicographically-smallest-string-after-deleting-duplicate-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3934-smallest-unique-subarray) |
 ## String
 |  |
@@ -473,6 +475,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
+| [3842-toggle-light-bulbs](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting
@@ -1142,6 +1145,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3819-rotate-non-negative-elements](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3819-rotate-non-negative-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Manacher
 |  |
 | ------- |
