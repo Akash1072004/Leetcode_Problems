@@ -74,6 +74,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -394,6 +395,7 @@
 | [3816-lexicographically-smallest-string-after-deleting-duplicate-characters](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3816-lexicographically-smallest-string-after-deleting-duplicate-characters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
@@ -1146,6 +1148,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3819-rotate-non-negative-elements](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3819-rotate-non-negative-elements) |
 | [3842-toggle-light-bulbs](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Akash1072004/Leetcode_Problems/tree/master/3894-traffic-signal-color) |
 ## Manacher
 |  |
 | ------- |
